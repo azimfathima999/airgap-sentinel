@@ -59,3 +59,8 @@ Thumbs.db
 .pytest_cache/
 .coverage
 htmlcov/
+
+# CDR staging / runtime pointers
+active_version.json
+out_clean/
+out_bad/
